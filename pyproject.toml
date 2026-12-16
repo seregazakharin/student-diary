@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+concurrency = ["thread", "greenlet"]
+
+[tool.ruff]
+line-length = 79

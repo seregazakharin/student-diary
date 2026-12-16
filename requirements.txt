@@ -1,0 +1,12 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+pydantic==2.11.7
+SQLAlchemy[asyncio]==2.0.43
+aiosqlite==0.21.0
+alembic==1.16.5
+redis==6.4.0
+argon2-cffi==25.1.0
+pytest==8.4.2
+pytest-cov==7.1.0
+httpx==0.28.1
+fakeredis==2.31.1
